@@ -1,0 +1,6 @@
+# AlphaFlow AI configuration
+# Replace YOUR_API_KEY_HERE with a real key before running AI features.
+# NEVER commit a real key to GitHub - keep this placeholder in the submitted version.
+API_KEY=YOUR_API_KEY_HERE
+API_URL=https://open.bigmodel.cn/api/paas/v4/chat/completions
+MODEL=glm-4-flash
